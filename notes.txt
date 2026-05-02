@@ -1,0 +1,5 @@
+
+Instalation for authentication 
+1) jsonwebtoken
+2) bcryptjs
+3) nodemailer
